@@ -93,7 +93,7 @@ class Uploader:
 
             description = (
                 Config.VIDEO_DESCRIPTION
-                + "\nUploaded to YouTube with https://tx.me/Utubeitbot"
+                + "\nUploaded to YouTube with Telegram"
             )[:5000]
 
             privacy_status = Config.UPLOAD_MODE or "private"
@@ -121,9 +121,7 @@ class Uploader:
                 f"Title: {title}\n"
                 f"Link: https://youtu.be/{video_id}\n\n"
                 f"Category ID: {category_name} | Category Code: {category_id}\n"
-                "**@HxBots | [@oVo-HxBots](https://github.com/oVo-HxBots)**"
-                "\n\n"
-                "**Thanks For Using Our Bot. Use /upgrade To Upload Unlimited Videos.**"
+    
             )
         except Exception as exc:
             log.error(exc, exc_info=True)
